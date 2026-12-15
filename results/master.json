@@ -1,0 +1,156 @@
+{
+  "file": "WERK_Systemfehler-im-Paradies_11534a5f.jpg",
+  "sha256": "f74daf812401916f62dae03b1f0e8bbfc4e0e25626f1be72878c8acb4cc3b0cb",
+  "format": "JPEG",
+  "mode": "RGB",
+  "width": 8000,
+  "height": 8000,
+  "grayscale_check": {
+    "r_equals_g": true,
+    "g_equals_b": true,
+    "max_channel_difference": 0
+  },
+  "vertical_period": {
+    "method": "dominant peak of the FFT magnitude spectrum of the column-mean profile",
+    "dominant": {
+      "bin": 88,
+      "period_px": 90.91,
+      "magnitude": 79597.7
+    },
+    "top_peaks": [
+      {
+        "bin": 88,
+        "period_px": 90.91,
+        "magnitude": 79597.7
+      },
+      {
+        "bin": 84,
+        "period_px": 95.24,
+        "magnitude": 20594.2
+      },
+      {
+        "bin": 76,
+        "period_px": 105.26,
+        "magnitude": 11760.9
+      },
+      {
+        "bin": 100,
+        "period_px": 80.0,
+        "magnitude": 11515.0
+      },
+      {
+        "bin": 104,
+        "period_px": 76.92,
+        "magnitude": 10684.2
+      },
+      {
+        "bin": 60,
+        "period_px": 133.33,
+        "magnitude": 9987.2
+      },
+      {
+        "bin": 112,
+        "period_px": 71.43,
+        "magnitude": 8660.2
+      },
+      {
+        "bin": 176,
+        "period_px": 45.45,
+        "magnitude": 8066.4
+      }
+    ],
+    "fine_band_half_period": {
+      "method": "column-profile spectrum peak nearest twice the dominant frequency",
+      "bin": 176,
+      "period_px": 45.45,
+      "magnitude": 8066.4
+    }
+  },
+  "horizontal_band_period": {
+    "method": "dominant peak of the FFT magnitude spectrum of the row-mean profile",
+    "dominant": {
+      "bin": 14,
+      "period_px": 571.43,
+      "magnitude": 30268.1
+    },
+    "top_peaks": [
+      {
+        "bin": 14,
+        "period_px": 571.43,
+        "magnitude": 30268.1
+      },
+      {
+        "bin": 16,
+        "period_px": 500.0,
+        "magnitude": 17929.6
+      },
+      {
+        "bin": 32,
+        "period_px": 250.0,
+        "magnitude": 7836.4
+      },
+      {
+        "bin": 30,
+        "period_px": 266.67,
+        "magnitude": 6520.5
+      },
+      {
+        "bin": 37,
+        "period_px": 216.22,
+        "magnitude": 6215.4
+      },
+      {
+        "bin": 12,
+        "period_px": 666.67,
+        "magnitude": 5839.3
+      },
+      {
+        "bin": 35,
+        "period_px": 228.57,
+        "magnitude": 5321.2
+      },
+      {
+        "bin": 9,
+        "period_px": 888.89,
+        "magnitude": 4313.3
+      }
+    ]
+  },
+  "neighbour_difference": {
+    "method": "mean absolute difference between neighbouring pixels, 8-bit grey levels",
+    "across_stripes_horizontal": 2.49,
+    "along_stripes_vertical": 1.0
+  },
+  "mirror_error": {
+    "method": "mean absolute difference between the image and its mirror, 8-bit grey levels",
+    "left_right": 2.39,
+    "top_bottom": 33.66
+  },
+  "histogram_entropy_bits": 7.21,
+  "scaling_test": {
+    "crop_size": [
+      7968,
+      8000
+    ],
+    "trim_px": 32,
+    "output_size": [
+      224,
+      224
+    ],
+    "resampling": "Lanczos (Pillow)",
+    "shifts": [
+      {
+        "shift_px": 0,
+        "mean_abs_grey_diff_vs_0": 0.0
+      },
+      {
+        "shift_px": 16,
+        "mean_abs_grey_diff_vs_0": 28.28
+      },
+      {
+        "shift_px": 32,
+        "mean_abs_grey_diff_vs_0": 48.2
+      }
+    ]
+  }
+}
