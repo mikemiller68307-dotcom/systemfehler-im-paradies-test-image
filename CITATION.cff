@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this test image, please cite it as below."
+title: "Systemfehler im Paradies: open test image for vision AI"
+type: dataset
+authors:
+  - family-names: Enenkel
+    given-names: Mike
+    alias: Mike Coleman
+abstract: >-
+  Open test image based on the painting "Systemfehler im Paradies" by
+  Mike Enenkel (Mike Coleman), project "Mensch Maschine | UNIT 7", with
+  measurement scripts for examining how visual-analysis models perceive
+  art designed with machine perception in mind.
+keywords:
+  - test image
+  - computer vision
+  - vision-language models
+  - art
+license: CC-BY-NC-4.0
+date-released: "2026-12-15"
